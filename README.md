@@ -21,7 +21,8 @@ Follow these steps to set up a local virtual environment and run the project on 
 
 1. **Clone the repository (or navigate to your project directory):**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/mahachu/Wi-Fi_Security_Awareness_Checker.git
+
    cd Wi-Fi_Security_Awareness_Checker
    ```
 
